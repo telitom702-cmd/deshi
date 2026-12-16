@@ -15,6 +15,6 @@ DATABASE_URI = environ.get("DATABASE_URI", "")
 DATABASE_NAME = environ.get("DATABASE_NAME", "DreamZBotzDB")
 
 GROUP_ID = int(environ.get("GROUP_ID", "-1003916621020"))
-CHANNEL_ID = int(environ.get("CHANNEL_ID", "-1005979584417"))
+CHANNEL_ID = int(environ.get("CHANNEL_ID", "-1006048691845"))
 BIN_CHANNEL_ID = int(environ.get("BIN_CHANNEL_ID", "-1005979584417"))
 PORT = int(environ.get("PORT", "8080"))
